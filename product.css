@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.product-page {
+    display: flex;
+    gap: 40px;
+    max-width: 1300px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 12px;
+}
+
+.product-img {
+    flex: 1;
+}
+
+.product-img img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 12px;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.size-box h4 {
+    margin-bottom: 10px;
+}
+
+.sizes span{
+    border: 1px solid #444;
+    margin: 5px ;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.sizes span:hover,
+.sizes span:active {
+    border-color: #ffa41c;
+    color: #ffa41c;
+}
+
+.product-info {
+    flex: 1.5;
+}
+
+.product-info h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.product-info h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+.product-info p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 12%;
+}
+
+.delivery h4{
+    margin-bottom: 16px;
+}
+
+.pin{
+    width: 180px;
+    height: 30px;
+    margin-bottom: 12px;
+}
+
+.pincode button {
+    margin: 10px;
+    padding: 4px;
+    width: 70px;
+}
+
+.delivery span{
+    font-size: medium;
+    line-height: 1.7;
+}
+
+.product-summary {
+    flex: 1;
+    border-left: 1px solid #e0e0e0;
+    padding-left: 30px;
+}
+
+.product-price .price {
+    font-size: 28px;
+    font-weight: bold;
+    color: #b12704;
+}
+
+.rating {
+    color: #f3b400;
+    margin: 8px 0 20px;
+}
+
+.product-detail h4,
+.product-size h4,
+.product-pack h4 {
+    font-size: 16px;
+    margin: 16px 0 6px;
+    color: #222;
+}
+
+.product-detail ul,
+.product-pack ul {
+    padding-left: 18px;
+    line-height: 1.6;
+    font-size: 14px;
+    color: #444;
+}
+
+.product-size p {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 8px;
+}
+
+.cart-btn,
+.buy-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.cart-btn {
+    background-color: #ffd814;
+}
+
+.cart-btn:hover {
+    background-color: #f7ca00;
+}
+
+.buy-btn {
+    background-color: #ffa41c;
+}
+
+.buy-btn:hover {
+    background-color: #fa8900;
+}

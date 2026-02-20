@@ -1,0 +1,62 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.order_page{
+    background: linear-gradient(to bottom,rgba(199, 125, 13, 0.15),#f7f7f7);
+}
+
+.order_card {
+    text-align: center;
+    background-color: #ffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin: 5%;
+    padding: 25px;
+}
+
+.order_page h2{
+    padding: 50px;
+    text-align: center;
+}
+
+.order_head{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.status_pending {
+    background-color: #fff3e0;
+    color: #ef6c00;
+    padding: 4px 7px;
+    border-radius: 10px;
+}
+
+.status_delivered {
+    background-color: #e6f7ec;
+    color: #2e7d32;
+    padding: 4px 7px;
+    border-radius: 10px;
+}
+
+.order_body {
+    display: flex;
+    gap:40px;
+    text-align: center;
+}
+
+.order_body img{
+    width: 120px;
+    border-radius: 10px;
+}
+
+.order_info h4{
+    margin-bottom: 10px;
+}
+
+.order_info p{
+    margin-bottom: 4px;
+}

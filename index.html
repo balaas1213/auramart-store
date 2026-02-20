@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AuraMart</title>
+  <link rel="shortcut-icon" href="C:\Users\balaa\Downloads\auramart logo.png">
+  <link rel="stylesheet"
+   href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+   <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="header">
+    <h1 class="logo"><i>Aura<span>Mart</span></i></h1>
+    <input class="search" type="search" placeholder="Search" id="searchInput" >
+    <div class="icon">
+      <i class="fa-solid fa-heart"></i>
+      <a href="cart.html" class="cart_link">
+        <i class="fa-solid fa-cart-arrow-down"></i>
+        <span class="cart-count">1</span>
+      </a>
+      <i class="fa-solid fa-user"></i>
+      <a href="order.html" class="order_link"><p>My Orders</p></a>
+    </div>
+  </div>
+
+  <div class="categories">
+    <p data-filter="all" class="active">All</p>
+    <div class="category-item">
+      <p data-filter="dress">Dresses</p>
+      <div class="dropdown">
+        <span>Kurta set</span>
+        <span>Ethanic Wear</span>
+        <span>Party Wear</span>
+      </div>
+    </div>
+    <div class="category-item">
+      <p data-filter="electronics">Electronics</p>
+      <div class="dropdown">
+        <span>Mobile</span>
+        <span>Headphone</span>
+        <span>Smart Watches</span>
+      </div>
+    </div>
+    <div class="category-item">
+      <p data-filter="shoes">Shoes</p>
+      <div class="dropdown">
+        <span>Sports</span>
+        <span>Casual</span>
+        <span>Formal</span>
+      </div>
+    </div>
+    <div class="category-item">
+      <p data-filter="sandals">Sandals</p>
+      <div class="dropdown">
+        <span>Men</span>
+        <span>Women</span>
+      </div>
+    </div>
+    <div class="category-item">
+      <p data-filter="Home&kitchen">Home & Kitchen</p>
+      <div class="dropdown">
+        <span>Home Decor</span>
+        <span>Appliances</span>
+        <span>Kitchen Storage</span>
+      </div>
+    </div>
+    <div class="category-item">
+      <p data-filter="beauty">Beauty</p>
+      <div class="dropdown">
+        <span>Hair Care</span>
+        <span>Skin Care</span>
+        <span>Jewels</span>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Big Sale is Live 🔥</h1>
+      <p>Up to 50% off on Fashion, Electronics & more</p>
+      <button>Shop Now</button>
+    </div>
+  </div>
+
+  <div class="products">
+    <div class="section-title">Trending products</div>
+
+    <div class="product-grid">
+      
+      <div class="product-card" data-category="electronics">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+        <h3>Smart Watch</h3>
+        <p class="price">₹2,500</p>
+        <p class="rating">⭐⭐⭐⭐☆</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <a href="product.html" class="product-link">
+      <div class="product-card" data-category="dress">
+        <img src="https://i.pinimg.com/736x/9a/12/39/9a1239ae9521de9291050e95930be750.jpg">
+        <h3>Dress</h3>
+        <p class="price">₹1,499</p>
+        <p class="rating">⭐⭐⭐⭐⭐</p>
+        <button>Add to Cart</button>
+      </div>
+      </a>
+
+      <div class="product-card" data-category="electronics">
+        <img src="https://i.pinimg.com/1200x/8c/db/e1/8cdbe123010c380e20f264a8fdd57938.jpg">
+        <h3>Wireless Headphone</h3>
+        <p class="price">₹3,499</p>
+        <p class="rating">⭐⭐⭐⭐☆</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="shoes">
+        <img src="https://i.pinimg.com/1200x/d2/c0/06/d2c006dcbc7a4851915d41e6e3973a02.jpg">
+        <h3>Running shoes</h3>
+        <p class="price">₹2,299</p>
+        <p class="rating">⭐⭐⭐⭐☆</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="offer-strip">
+    <div class="offer-item">
+      🚚 <span>Free Delivery above ₹999</span>
+    </div>
+    <div class="offer-item">
+      🔄 <span>Easy 7 Days Return</span>
+    </div>
+    <div class="offer-item">
+      🔒 <span>100% Secure Payments</span>
+    </div>
+  </div>
+
+  <footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h2>AuraMart</h2>
+      <p>Your one-stop shop for fashion, electronics & lifestyle products.</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <ul>
+        <li>Home</li>
+        <li>Shop</li>
+        <li>Categories</li>
+        <li>Contact</li>
+      </ul>
+    </div>
+
+    <div class="footer-box">
+      <h3>Customer Service</h3>
+      <ul>
+        <li>Help Center</li>
+        <li>Returns</li>
+        <li>Shipping</li>
+        <li>FAQs</li>
+      </ul>
+    </div>
+
+    <div class="footer-box">
+      <h3>Follow Us</h3>
+      <div class="social-icons">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 AuraMart. All Rights Reserved.</p>
+  </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+
+
